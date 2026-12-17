@@ -1,6 +1,6 @@
 Title: Wish list
 Date: 2022-03-21 07:46:00
-Modified: 2026-12-15 09:30:00
+Modified: 2026-12-17 10:29:07
 Slug: wish-list
 Status: published
 
@@ -23,6 +23,16 @@ A "curated" list of my wish list:
 - Skaven: Krittok Foulblade
 - Skaven: Master Moulder
 - Skaven: Warlock Galvaneer
+- Kharadron Overlords: Grundstok Gunhauler
+- Kharadron Overlords: Arkanaut Frigate
+- Kharadron Overlords: Aetheric Navigator
+- Kharadron Overlords: Aether-Khemist
+- Kharadron Overlords: Endrinmaster with Endrinharness
+- Kharadron Overlords: Drekki Flynt
+- Kharadron Overlords: Codewright
+- Kharadron Overlords: Endrinmaster with Dirigible Suit
+- Kharadron Overlords: Null-Khemist
+- Kharadron Overlords: Arkanaut Admiral
 - Stormcast Eternals: Lord-Commander Bastian Carthalos
 - Skaven: Deathmaster
 - Space Marines: Sternguard Veteran Squad
