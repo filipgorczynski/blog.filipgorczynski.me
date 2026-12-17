@@ -9,6 +9,8 @@ A "curated" list of my wish list:
 - Khazalite Holds: Thrynn
 - Khazalite Holds: Runewright
 - Khazalite Holds: High Kyng Valankrom
+- Adeptus Mechanicus: Thulia Ghuld
+- Adeptus Mechanicus: Belisarius Cawl
 - Skaven: Vizzik Skour, Prophet of the Horned Rat
 - Space Marines: Ultramarines Captain Titus and The Wardens of Ultramar
 - Skaven: Verminlord
@@ -19,6 +21,9 @@ A "curated" list of my wish list:
 - Seraphon: Blessed Tetaxi, Prophet of Tepok
 - Seraphon Saurus Astrolith Bearer
 - Skaven: Krittok Foulblade
+- Skaven: Master Moulder
+- Skaven: Warlock Galvaneer
+- Stormcast Eternals: Lord-Commander Bastian Carthalos
 - Skaven: Deathmaster
 - Space Marines: Sternguard Veteran Squad
 - Space Marine - Company Heroes
