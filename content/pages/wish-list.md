@@ -45,8 +45,7 @@ A "curated" list of my wish list:
 - Słuchawki Sony WH-1000XM4B ANC Czarny
 - [Scythe: Pojedynek Melocha - Scythe kontra Ekspedycyje](https://grybezpradu.eu/scythe-ekspedycyje-pojedynek-melocha-dodatek-crossover)
 - [Everdell drewniane Wieczne Drzewo](https://grybezpradu.eu/everdell-drewniane-wieczne-drzewo)
-- [Everdell Farshore (Dalekobrzeg) Wooden Lighthouse EN](https://grybezpradu.eu/Everdell-Farshore-Essentials-Edition-Upgrade-Pack)
-- [Everdell Farshore (Dalekobrzeg) Essentials Edition Upgrade Pack EN](https://grybezpradu.eu/Everdell-Farshore-Essentials-Edition-Upgrade-Pack)
+- [Everdell Farshore (Dalekobrzeg) Wooden Lighthouse EN](https://grybezpradu.eu/Everdell-Farshore-Wooden-Lighthouse)
 - [Joyride: Turbo](https://planszeo.pl/gry-planszowe/joyride-turbo)
 - [Kostki RPG Rlyeh](https://rgfk.pl/kostki-rpg-rlyeh-zestaw-7-metalowych-kosci/60656.html)
 - [Insert do gry Pagan](https://gamu.pl/produkt/insert-do-gry-pagan/)
