@@ -1,6 +1,6 @@
 Title: Wish list
 Date: 2022-03-21 07:46:00
-Modified: 2026-12-17 10:29:07
+Modified: 2026-12-23 12:02:19
 Slug: wish-list
 Status: published
 
@@ -34,18 +34,73 @@ A "curated" list of my wish list:
 - Kharadron Overlords: Null-Khemist
 - Kharadron Overlords: Arkanaut Admiral
 - Stormcast Eternals: Lord-Commander Bastian Carthalos
+- [Zestaw 150 farb Warhammer Colour Tone Pro](https://hegemonshop.com/pl/oferta/17073-zestaw-150-farb-warhammer-colour-tone-pro.html)
+- Solar Auxilia: Aethon Heavy Sentinel
+- Horus Heresy: Thousand Sons: Ahzek Ahriman
 - Skaven: Deathmaster
 - Space Marines: Sternguard Veteran Squad
 - Space Marine - Company Heroes
 - Orruk Warclans: Swampboss Skumdrekk
+- Cities of Sigmar: Aqshian Pyrocaster
+- Horus Heresy: Archmagos Draykavac
+- Mechanicum: Arcuitor Magisterium
+- Dark Angels: Belial, Grand Master of The Deathwing
+- Orks: Big Mek Dakkarig
+- Black Templars Marshal
+- Space Marines: Bladeguard Veterans
+- Grey Knights: Castellan Crowe
+- Mechanicum: Castellax Battle-automata Maniple
+- Stormcast Eternals: Celestant-Prime
+- Legiones Astartes: Centurion with Power Maul
+- [Changecaster](https://www.warhammer.com/en-PL/shop/changecaster-2022)
+- Astra militarum: Commissar Yarrick
+- Custodes: Contemptor-Galatus Dreadnought
+- Black Templars: Crusade Ancient
+- Officio Assassinorum: Culexus Assassin
+- Imperial Fists: Darnath Lysander
+- Horus Heresy Imperial Fists: Fafnir Rann
+- Horus Heresy Space Wolves Geigor Fell-Hand
+- Grand Cathay: Sky Lantern
+- Adeptus Mechanicus: Hastarii
+- Imperial Agents: Inquisitor Kroyle
+- Mechanicum: Karacnos Assault Tank
+- Kharadron Overlords: Aetheric Navigator
+- Kill Team: Canoptek Circle
+- Kill Team: Sanctifiers
+- Kill Team: The Red Terror
+- Kill Team: Wolf Scouts
+- Legiones Astartes: Legion Praetor with Power Axe
+- Legiones Astartes: Legion Praetor with Power Sword
+- Lord of Change
+- Hedonites of Slaanesh: Lord of Hysteria
+- World Eaters: Lotara Sarrin – Mistress of the Conqueror
+- Cities of Sigmar: Mallus Forgepriest
+- Mechanicum Magos Macrotek Enginseer & Servo-automata
+- Mechanicum Scyllax Guardian-Automata Covenant
+- Horus Heresy Mechanicum: Combat Force
+- Horus Heresy: MKIII Breacher Squad
+- Chaos Space Marines: Mutilators
+- Aeldari: Prince Yriel
+- Necrons: Psychomancer
+- Questoris Knight Magaera
+- Chaos Space Marines: Red Corsairs Reave-Captain
+- Blood Bowl: Ripper Bolgrot & Fungus The Loon
+- Custodes: Shield Captain
+- Skitarii Battle-Pilgrym Marshal
+- Custodes: Telemon Heavy Dreadnought
+- Mechanicum: Thallax Cohort
+- Mechanicum: Thanatar Calix Siege-automata
+- Mechanicum: Ursarax Cohort
+- Mechanicum: Vultarax Stratos-Automata
+- Orks: Warboss
+- Orks: Wazdakka Gutsmek
+- Orks: Weirdboy
 - More WH40: Convergence of Dominion, Flayed Ones, Necrons Royal Court, Chronomancer, Royal Warden, C'tan Shard of the Void Dragon, Monolith, Canoptek Wraiths, Obelisk & Transcendent C'tan, Canoptek Spyder
 - [Notes 1](https://rgfk.pl/skorzany-notatnik-zeszyt-notes-steampunkowy-pociag-a5-100-stron/56740.html), [Notes 2](https://rgfk.pl/notatnik-zeszyt-notes-pamietnik-oko-zielonego-smoka-a5-220-stron/62148.html), [Notes 3](https://rgfk.pl/skorzany-notatnik-zeszyt-notes-pamietnik-straznik-krolestwa-a5-100-stron/62136.html), [Notes 4](https://rgfk.pl/notatnik-zeszyt-notes-pamietnik-skorzany-zlota-roza-wiatrow-dziennik-retro-200-stron/68699.html), [Notes 5](https://rgfk.pl/notatnik-zeszyt-notes-pamietnik-krag-plonacego-a5-220-stron/62147.html)
 - [Kubek](https://www.othertees.com/sklep/product/2276/Kubek-We-Are-What-We-Eat-So-I-Am-Trash)
 - [Afnan Supremacy Collector's Edition](https://www.notino.pl/afnan/supremacy-collectors-edition-woda-perfumowana-dla-mezczyzn/)
 - Słuchawki Sony WH-1000XM4B ANC Czarny
 - [Scythe: Pojedynek Melocha - Scythe kontra Ekspedycyje](https://grybezpradu.eu/scythe-ekspedycyje-pojedynek-melocha-dodatek-crossover)
-- [Everdell drewniane Wieczne Drzewo](https://grybezpradu.eu/everdell-drewniane-wieczne-drzewo)
-- [Everdell Farshore (Dalekobrzeg) Wooden Lighthouse EN](https://grybezpradu.eu/Everdell-Farshore-Wooden-Lighthouse)
 - [Joyride: Turbo](https://planszeo.pl/gry-planszowe/joyride-turbo)
 - [Kostki RPG Rlyeh](https://rgfk.pl/kostki-rpg-rlyeh-zestaw-7-metalowych-kosci/60656.html)
 - [Insert do gry Pagan](https://gamu.pl/produkt/insert-do-gry-pagan/)
